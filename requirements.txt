@@ -1,0 +1,6 @@
+alpaca-trade-api>=3.0.0
+urllib3>=2.0.0          # alpaca-trade-api 3.x pins <2 but needs >=2 with requests 2.32+
+python-dotenv>=1.0.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+numpy>=1.24.0

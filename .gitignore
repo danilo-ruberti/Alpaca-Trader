@@ -1,0 +1,23 @@
+# Credentials — NEVER commit
+.env
+.claude
+docs
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Data & plots (large files, reproducible)
+data/market_data/
+data/plots/
+data/sessions/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
